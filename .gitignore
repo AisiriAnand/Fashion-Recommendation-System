@@ -1,0 +1,32 @@
+# Large data files
+Images_features.pkl
+filenames.pkl
+
+# Dataset folder
+dataset fashion/
+
+# Upload folder
+upload/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
